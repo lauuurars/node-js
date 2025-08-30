@@ -1,0 +1,31 @@
+{
+    "name": "dmi-20252-node-js",
+    "version": "1.0.0",
+    "description": "node js",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/lauuurars/node-js.git"
+    },
+    "keywords": [
+        "dmi",
+        "20252"
+    ],
+    "author": "Laura Riascos",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/lauuurars/node-js/issues"
+    },
+    "homepage": "https://github.com/lauuurars/node-js#readme",
+    "devDependencies": {
+        "@faker-js/faker": "^10.0.0"
+    },
+    "dependencies": {
+        "lodash": "^4.17.21"
+    }
+}
